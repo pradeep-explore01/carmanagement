@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Styled Frame</title>
+    <style>
+      /* General reset */
+      * {
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+      }
+
+      body {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          background-color: #f2f2f2;
+          background: url('img/about.png') no-repeat center center/cover;
+      }
+
+      .frame {
+          position: relative;
+          width: 90%;
+          max-width: 900px;
+          height: 500px;
+          overflow: hidden;
+          border: 10px solid black;
+          border-radius: 20px;
+
+          /* Centering content inside */
+          display: flex;
+          justify-content: center;
+          align-items: center;
+      }
+
+      /* White box in center */
+      .white-box {
+          position: absolute;
+          top: 50px;
+          left: 50px;
+          right: 50px;
+          bottom: 50px;
+          background-color: white;
+          border-radius: 20px;
+          z-index: 5;
+      }
+
+      /* Overlay shapes */
+      .overlay {
+          position: absolute;
+          width: 200px;
+          height: 50px;
+          border-radius: 25px;
+          z-index: 4;
+      }
+
+      .green {
+          background-color: #3efb58;
+          top: -20px;
+          left: -50px;
+          transform: rotate(15deg);
+      }
+
+      .blue {
+          background-color: #0066ff;
+          bottom: -20px;
+          right: -50px;
+          transform: rotate(-15deg);
+      }
+
+      /* Centered Content */
+      .content {
+          position: absolute;
+          z-index: 10;
+          width: 80%;
+          max-width: 600px;
+          text-align: center;
+          background-color: rgba(255, 255, 255, 0.9);
+          padding: 20px;
+          border-radius: 10px;
+          box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+          font-family: Arial, sans-serif;
+      }
+
+      .content p {
+          margin-bottom: 10px;
+          line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="frame">
+      <div class="overlay green"></div>
+      <div class="overlay blue"></div>
+      <div class="white-box"></div>
+      
+      <!-- Centered Content -->
+      <section class="content" id="Aboutus">
+        <p><strong><em>About us</em></strong></p>
+        <p>At <b>fix_my_car</b> we understand that your vehicle is more than just a mode of transportation it’s an essential part of your daily life. Our mission is to deliver top-quality vehicle maintenance and repair services with a focus on precision, reliability, and customer satisfaction....</p>
+      </section>
+    </div>
+  </body>
+</html>

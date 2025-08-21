@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>status</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            background: url('img/ser2.jpg') no-repeat center center/cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .form-container {
+            background-color:#fff017s;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 600px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        form {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            margin: 10px 0;
+            width: 48%;
+        }
+
+        label {
+            font-weight: bold;
+            color: #555;
+            margin-right: 10px;
+            width: 25%; /* Adjust the label width */
+        }
+
+        input[type="text"],
+        input[type="name"],
+        input[type="model"],
+        input[type="year"],
+        input[type="vinnumber"] {
+            width: 70%; /* Adjust input width */
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #ccc;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            width: 100%;
+        }
+
+        button:hover {
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+          <form action="alignmentstatus.jsp">
+        <h1>alignment status</h1>
+        
+            <div class="form-group">
+                <label for="name">name:</label>
+                <input type="text1" id="text1" name="text1" placeholder="" required>
+            </div>
+
+            <div class="form-group">
+                <label for="model">model:</label>
+                <input type="text2" id="text2" name="text2" placeholder="" required>
+            </div>
+
+            <div class="form-group">
+                <label for="year">year:</label>
+                <input type="text3" id="text3" name="text3" placeholder="" required>
+            </div>
+
+            <div class="form-group">
+                <label for="vinnumber">vin number:</label>
+                <input type="text4" id="text4" name="text4" placeholder="" required>
+            </div>
+      
+            <button type="submit">check</button>
+        </form>
+    </div>
+</body>
+</html>

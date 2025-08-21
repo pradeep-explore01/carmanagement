@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Form</title>
+    <style> 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+             background: url('img/Wheel.jpg') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center; 
+            align-items: center;     
+            margin: 0;
+        }
+
+       
+        .form-container {
+            background-color: #fff;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 400px;
+            width: 100%;
+            text-align: center; 
+        }
+
+       
+        h1 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        
+        form {
+            display: flex;
+            flex-direction: column; 
+            align-items: center;    
+        }
+
+       
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%; 
+            margin: 10px 0;
+            text-align: left;
+        }
+
+        label {
+            font-weight: bold;
+            color: #555;
+            text-align: left;
+            flex: 1;
+        }
+
+       
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #333;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <form action="wheelalignment1.html">
+        <h1>Wheel Alignment</h1>
+        <form>
+            <!-- 3D Wheel Alignment -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="3d_wheel_alignment" name="alignment" value="3D Wheel Alignment">
+                    3D Wheel Alignment
+                </label>
+            </div>
+
+            <!-- Thrust Alignment -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="thrust_alignment" name="alignment" value="Thrust Alignment">
+                    Thrust Alignment
+                </label>
+            </div>
+
+            <!-- Laser Wheel Alignment -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="laser_wheel_alignment" name="alignment" value="Laser Wheel Alignment">
+                    Laser Wheel Alignment
+                </label>
+            </div>
+
+            <!-- Digital Wheel Alignment -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="digital_wheel_alignment" name="alignment" value="Digital Wheel Alignment">
+                    Digital Wheel Alignment
+                </label>
+            </div>
+            <button type="submit">Book</button>
+
+            <!-- Submit Button -->
+            <!--<button type="submit">Book Alignment</button>-->
+            <!--<div class="button-card-inner" onclick="window.location.href='wheelalignment1.html';">Book alignamnet</div>-->
+        </form>
+    </div>
+</body>
+</html>

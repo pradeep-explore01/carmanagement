@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Form</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+       
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            background: url('img/Engine.jpg') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center; 
+            align-items: center;   
+            margin: 0;
+        }
+
+        
+        .form-container {
+            background-color: #fff;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 400px;
+            width: 100%;
+            text-align: center; 
+        }
+
+        
+        h1 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        
+        form {
+            display: flex;
+            flex-direction: column; 
+            align-items: center;    
+        }
+
+        
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%; 
+            margin: 10px 0;
+            text-align: left;
+        }
+
+        label {
+            font-weight: bold;
+            color: #555;
+            text-align: left;
+            flex: 1;
+        }
+
+        
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+
+        
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #333;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+          <form action="engine.html">
+        <h1>Engine Works</h1>
+        <form>
+            <!-- Engine Compression Test -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="engine_compression" name="engine_work" value="Engine Compression Test">
+                    Engine Compression Test
+                </label>
+            </div>
+
+            <!-- Fuel System Cleaning -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="fuel_system_cleaning" name="engine_work" value="Fuel System Cleaning">
+                    Fuel System Cleaning
+                </label>
+            </div>
+
+            <!-- Engine Mounts Inspection and Replacement -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="engine_mounts" name="engine_work" value="Engine Mounts Inspection and Replacement">
+                    Engine Mounts Inspection and Replacement
+                </label>
+            </div>
+
+            <!-- Exhaust System Check -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="exhaust_system_check" name="engine_work" value="Exhaust System Check">
+                    Exhaust System Check
+                </label>
+            </div>
+            <button type="submit">Book</button>
+            
+            <!-- Submit Button -->
+            <!--<button type="submit">Book</button>-->
+             <!--<div class="button-card-inner" onclick="window.location.href='engine.html';">Book</div>-->
+        </form>
+    </div>
+</body>
+</html>

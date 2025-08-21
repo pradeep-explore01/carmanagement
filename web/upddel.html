@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete and Update</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            max-width: 350px;
+            width: 100%;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            color: #444;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .form-group {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .form-group label {
+            font-weight: normal;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #007BFF;
+            border: none;
+            color: #fff;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Delete Card -->
+        <div class="card">
+            <h2>Delete Car</h2>
+            <form action="delete1.jsp" method="post">
+                <label for="delete-name">Enter Name to Delete:</label>
+                <input type="text" name="text1" id="delete-name" required>
+                <button type="submit">Delete</button>
+            </form>
+        </div>
+
+        <!-- Update Card -->
+        <div class="card">
+            <h2>Update Services</h2>
+            <form action="serupd.html" method="get">
+                <div class="form-group">
+                    <input type="checkbox" id="service" name="service" value="service">
+                    <label for="service">Service</label>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="wheel_alignment" name="service" value="Wheel Alignment">
+                    <label for="wheel_alignment">Wheel Alignment</label>
+                </div>
+
+                <div class="form-group">
+                    <input type="checkbox" id="engine_works" name="service" value="Engine Works">
+                    <label for="engine_works">Engine Works</label>
+                </div>
+
+                <button type="submit">Update Services</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

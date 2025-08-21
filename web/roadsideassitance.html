@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Centered Form</title>
+    <style>
+        /* Reset styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Centering the entire page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            background: url('img/road1') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            justify-content: center; /* Horizontal center */
+            align-items: center;     /* Vertical center */
+            margin: 0;
+        }
+
+        /* Form container styles */
+        .form-container {
+            background-color: #fff;
+            padding: 20px 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            max-width: 400px;
+            width: 100%;
+            text-align: center; /* Center-align the content inside the form */
+        }
+
+        /* Heading */
+        h1 {
+            margin-bottom: 20px;
+            font-size: 24px;
+            color: #333;
+        }
+
+        /* Form styles */
+        form {
+            display: flex;
+            flex-direction: column; /* Stack form elements vertically */
+            align-items: center;    /* Center-align form elements horizontally */
+        }
+
+        /* Form group */
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%; /* Full width for alignment */
+            margin: 10px 0;
+            text-align: left;
+        }
+
+        label {
+            font-weight: bold;
+            color: #555;
+            text-align: left;
+            flex: 1;
+        }
+
+        /* Checkbox styling */
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+
+        /* Button */
+        button {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #333;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #555;
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <form action="road.html">
+        <h1>Road assistance</h1>
+        <form>
+            <!-- Engine Oil Replacement -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="Tire Change" name="roadside assitance" value="Tire Change">
+                    Tire Change
+                </label>
+            </div>
+
+            <!-- Exhaust System -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="Battery Jump Start" name="roadside assitance" value="Battery Jump Start">
+                    Battery Jump Start
+                </label>
+            </div>
+
+            <!-- Chassis Lubrication -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="Lockout Assistance" name="roadside assitance" value="Lockout Assistance">
+                    Lockout Assistance
+                </label>
+            </div>
+
+            <!-- Inspect Belts -->
+            <div class="form-group">
+                <label>
+                    <input type="checkbox" id="Winching" name="roadside assitance" value="IWinching">
+                    Winching
+                </label>
+            </div>
+            <button type="submit">contact</button>
+
+            <!-- Submit Button -->
+            <!--<button type="submit">contact </button>-->
+              <!--<div class="button-card-inner" onclick="window.location.href='road.html';">contact</div>-->
+        </form>
+    </div>
+</body>
+</html>

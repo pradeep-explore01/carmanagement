@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+    <style>
+      /* Body Styling */
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        background: url('img/Auto-Repair-Service.jpg') no-repeat center center/cover;
+      }
+
+      .form-box {
+        max-width: 300px;
+        background: #f1f7fe;
+        overflow: hidden;
+        border-radius: 16px;
+        color: #010101;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      .form {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        padding: 32px 24px 24px;
+        gap: 16px;
+        text-align: center;
+      }
+
+      .title {
+        font-weight: bold;
+        font-size: 1.6rem;
+      }
+
+      .subtitle {
+        font-size: 1rem;
+        color: #666;
+      }
+
+      .form-container {
+        overflow: hidden;
+        border-radius: 8px;
+        background-color: #fff;
+        margin: 1rem 0 0.5rem;
+        width: 100%;
+      }
+
+      .input {
+        background: none;
+        border: 0;
+        outline: 0;
+        height: 40px;
+        width: 100%;
+        border-bottom: 1px solid #eee;
+        font-size: 0.9rem;
+        padding: 8px 15px;
+      }
+
+      .form-section {
+        padding: 16px;
+        font-size: 0.85rem;
+        background-color: #e0ecfb;
+        box-shadow: rgb(0 0 0 / 8%) 0 -1px;
+      }
+
+      .form-section a {
+        font-weight: bold;
+        color: #0066ff;
+        transition: color 0.3s ease;
+      }
+
+      .form-section a:hover {
+        color: #005ce6;
+        text-decoration: underline;
+      }
+
+      .form button {
+        background-color: #0066ff;
+        color: #fff;
+        border: 0;
+        border-radius: 24px;
+        padding: 10px 16px;
+        font-size: 1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+      }
+
+      .form button:hover {
+        background-color: #005ce6;
+      }
+
+      .tabs {
+        display: flex;
+        justify-content: space-around;
+        border-bottom: 2px solid #e0ecfb;
+        cursor: pointer;
+      }
+
+      .tab {
+        padding: 10px;
+        font-weight: bold;
+        color: #666;
+      }
+
+      .tab.active {
+        color: #0066ff;
+        border-bottom: 2px solid #0066ff;
+      }
+
+      .hidden {
+        display: none;
+      }
+    </style>
+    <script> 
+      function showTab(tabId) {
+        document.querySelectorAll('.tab-content').forEach((content) => {
+          content.classList.add('hidden');
+        });
+        document.getElementById(tabId).classList.remove('hidden');
+
+        document.querySelectorAll('.tab').forEach((tab) => {
+          tab.classList.remove('active');
+        });
+        document.querySelector(`[data-tab="${tabId}"]`).classList.add('active');
+      }
+
+      function validateLogin() {
+        const username = document.getElementById('login-username').value;
+        const password = document.getElementById('login-password').value;
+
+        const validUsername = 'pradeep';
+        const validPassword = '8248995756';
+
+        if (username === validUsername & password === validPassword) {
+          alert('Login successful!');
+          window.location.href = 'upddel.html';
+        } else {
+          alert('Invalid username or password. Please try again.');
+        }
+      }
+    </script>
+  
+  <body>
+    <div class="form-box">
+      <div class="tabs">
+        <div class="tab active" data-tab="signup" onclick="showTab('signup')">Sign Up</div>
+        <div class="tab" data-tab="login" onclick="showTab('login')">Log In</div>
+      </div>
+
+      <div id="signup" class="tab-content">
+        <form class="form" action="car.html">
+          <span class="title">Sign Up</span>
+          <div class="form-container">
+            <input type="text" class="input" placeholder="Full Name">
+            <input type="text" class="input" placeholder="Mobile Number">
+            <!--<input type="text" class="input" placeholder="OTP">-->
+          </div>
+          <button>Register</button>
+        </form>
+      </div>
+
+        <div id="login" class="tab-content hidden">
+        <form class="form" onsubmit="event.preventDefault(); validateLogin();">
+          <span class="title">Log In</span>
+          <div class="form-container">
+            <input type="text" id="login-username" class="input" placeholder="Username" required>
+            <input type="password" id="login-password" class="input" placeholder="Password" required>
+          </div>
+          <button type="submit">Log In</button>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

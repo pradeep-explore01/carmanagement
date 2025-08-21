@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <style>
+      /* General reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        /*background-color: #f9f9f9;*/
+        background: url('img/contact.jpg') no-repeat center center/cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        padding: 20px;
+      }
+
+      .contact-container {
+        background: #ffffff;
+        width: 100%;
+        max-width: 600px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 30px;
+        text-align: center; /* Center-aligns content */
+      }
+
+      .contact-container h2 {
+        margin-bottom: 20px;
+        color: #333333;
+      }
+
+      .form-group {
+        margin-bottom: 15px;
+      }
+
+      label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: #555555;
+      }
+
+      button {
+        width: 100%;
+        background-color: #007BFF;
+        color: #ffffff;
+        border: none;
+        padding: 10px;
+        font-size: 1.1em;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+        margin-top: 10px;
+      }
+
+      button:hover {
+        background-color: #0056b3;
+      }
+
+      .contact-details {
+        margin-top: 20px;
+        font-size: 0.9em;
+        color: #777777;
+      }
+
+      .contact-details a {
+        color: #007BFF;
+        text-decoration: none;
+      }
+
+      .contact-details a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="contact-container">
+      <h2>Contact Us</h2>
+      <form action="#" method="post">
+        <div class="form-group">
+          <label for="name">Pradeep</label>
+          <!--<input type="text" id="name" name="name" placeholder="Enter your name" required />-->
+        </div>
+
+        <div class="form-group">
+          <label for="email">Pradeepsankar765@gmail.com</label>
+          <!--<input type="email" id="email" name="email" placeholder="Enter your email" required />-->
+        </div>
+          <div class="col-md-6">
+                     <div class="map">
+                        <figure><img src="img/map.jpg" alt="MAP"/></figure>
+                     </div>
+      </form>
+
+      <div class="contact-details">
+        <p>Call us at <a href="tel:+8248995756">+8248995756</a></p>
+        <p>Or email us at <a href="mailto:Pradeepsankar765@gmail.com">Pradeepsankar765@gmail.com</a></p>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Car Repair Services</title>
+    <style>
+        /* Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            height: 100%;
+            background-color: #f9fbfc;
+        }
+
+        .background {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            /*background: url('img/SP 1.webp') no-repeat center center/cover;*/
+            filter: blur(1px);
+        }
+
+        /* Main container */
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* Two equal columns */
+            gap: 20px;
+            height: 100%;
+            padding: 20px;
+        }
+
+        .left-row, .right-row {
+            display: table-row;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+        }
+
+        /* Main Card styling */
+        .card {
+            --bg: #e8e8e8;
+            --contrast: #e2e0e0;
+            position: relative;
+            width: 190px;
+            height: 254px;
+            padding: 9px;
+            background-color: black;
+            border-radius: 5px;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, 
+                        rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, 
+                        rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+        }
+
+        .card-overlay {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background: repeating-conic-gradient(var(--bg) 0.0000001%, var(--contrast) 0.000104%) 60% 60%/600% 600%;
+            filter: opacity(10%) contrast(105%);
+        }
+
+        .card-inner {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            background-color: #e2e0e0;
+            border-radius: 5px;
+            font-size: 20px;
+            font-weight: bold;
+            color: #010101;
+            text-align: center;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Image styling */
+        .card-inner figure {
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 70%; 
+        }
+
+        .card-inner img {
+            max-width: 110%;
+            max-height: 110%;
+            object-fit: contain;
+        }
+
+        /* Button Card styling */
+        .button-card {
+            position: relative;
+            width: 190px;
+            height: 60px; /* Smaller height for the button card */
+            padding: 9px;
+            background-color: white;
+            border-radius: 0.1px;
+            margin-top: 5px;
+            box-shadow: rgba(50, 50, 93, 0.25) 0px 20px 40px -10px, 
+                        rgba(0, 0, 0, 0.3) 0px 15px 30px -15px;
+        }
+
+        .button-card-inner {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            height: 100%;
+            background-color: #218838; /* Green */
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            border-radius: 1px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .button-card-inner:hover {
+            background-color: #218838;
+            color: #f9fbfc;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <!--<a href="dis.jsp" class="extra-btn">car status</a>-->
+        </nav>
+    </header>
+    <div class="background"></div> 
+
+    <!-- Main Container -->
+    <div class="container">
+       
+        <div class="right-row">
+            <div>
+                <div class=" button card right row">
+                    <div class="button card-inner row">
+                     <a href="serstatus.html">
+                        <figure>
+                           <img src="img/img1.png"alt"service"
+                                 style="cursor: pointer;">
+                        </figure>
+                     </a>
+                        <div>Service</div>
+                    </div>
+                </div>
+              
+            <div>
+                <div class="container">
+                <div class="row">
+             <div>     
+                <div class="button card row ">
+                    <div class="button card-inner">
+                    <a href="alignmentstatus.html">
+                        <figure>
+                            <img src="img/img2.png"alt"Wheel Alignment"
+                                 style="cursor:pointer;"><!-- comment -->
+                        </figure>
+                    </a>
+                    <div>Wheel Alignment</div>
+                </div>
+               </div>
+                     
+                      <div>
+                 <div class="row">
+                <div class="button card row">
+                    <div class="button card-inner">
+                    <a href="dis.jsp">
+                        <figure>
+                            <img src="img/img4.png"alt"Engine works"
+                                 style="cursor:pointer;"><!-- comment -->
+                        </figure>
+                    </a>
+                    <div>Engine works</div>
+                </div>
+               </div>
+        </div>
+    </div>
+</body>
+</html>
